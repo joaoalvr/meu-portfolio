@@ -3,43 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Portfólio de Design</title>
-    <style>
-        body { background-color: #000; color: #fff; font-family: 'Inter', sans-serif; margin: 0; }
-        header { display: flex; justify-content: space-between; padding: 20px 10% ; align-items: center; }
-        .neon-text { color: #bc13fe; text-shadow: 0 0 10px #bc13fe; } /* Altere para sua cor neon */
-        .hero { text-align: center; padding: 100px 20px; }
-        .hero h1 { font-size: 48px; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 50px 10%; }
-        .card { background: #1a1a1a; border-radius: 24px; padding: 20px; border: 1px solid #333; transition: 0.3s; }
-        .card:hover { border-color: #bc13fe; box-shadow: 0 0 20px rgba(188, 19, 254, 0.2); }
-        .card img { width: 100%; border-radius: 15px; }
-        footer { text-align: center; padding: 50px; color: #666; font-size: 14px; }
-        a { color: #fff; text-decoration: none; border-bottom: 1px solid #bc13fe; margin: 0 10px; }
-    </style>
+    <title>João Ricardo | Designer Gráfico</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <div style="font-weight: bold;">[SEU NOME]</div>
-        <nav>Projetos | Sobre | Contato</nav>
-    </header>
 
-    <section class="hero">
-        <h1>Design Gráfico que <span class="neon-text">Conecta.</span></h1>
-        <p>Transformando conceitos em identidades potentes.</p>
-    </section>
+    <main class="container">
+        <header class="hero">
+            <div class="profile-container">
+                <div class="profile-glow"></div>
+                <img src="eu.png" alt="João Ricardo" class="profile-img">
+            </div>
+            <div class="hero-text">
+                <h1>Olá, eu sou João Ricardo.<br><span>Designer Gráfico.</span></h1>
+                <p>Especialista em Branding, Design Editorial e Direção de Arte. Criando soluções visuais que destacam sua marca no mercado.</p>
+                <a href="#" class="btn-projects">Ver Meus Projetos</a>
+            </div>
+        </header>
 
-    <section class="grid">
-        <div class="card"><h3>Projeto 01</h3><p>Identidade Visual</p></div>
-        <div class="card"><h3>Projeto 02</h3><p>Social Media</p></div>
-        <div class="card"><h3>Projeto 03</h3><p>Branding</p></div>
-        <div class="card"><h3>Projeto 04</h3><p>Editorial</p></div>
-    </section>
+        <section class="projects-grid">
+            <div class="project-card" style="background-image: url('logo.png');">
+                <div class="overlay">
+                    <h3>Identidade Visual — BILL Financeiro</h3>
+                    <span>Social Mídia</span>
+                </div>
+            </div>
+            <div class="project-card" style="background-image: url('logo.png');">
+                <div class="overlay">
+                    <h3>Identidade Visual — Córtex</h3>
+                    <span>Social Mídia</span>
+                </div>
+            </div>
+            <div class="project-card" style="background-image: url('logo.png');">
+                <div class="overlay">
+                    <h3>Identidade Visual — DBA Alves</h3>
+                    <span>Social Mídia</span>
+                </div>
+            </div>
+            <div class="project-card" style="background-image: url('logo.png');">
+                <div class="overlay">
+                    <h3>Identidade Visual — Córtex Cloud</h3>
+                    <span>Social Mídia</span>
+                </div>
+            </div>
+        </section>
 
-    <footer>
-        <p>VAMOS CRIAR JUNTOS?</p>
-        <p><a href="#">Instagram</a> <a href="#">LinkedIn</a></p>
-        <p>© 2026 [Seu Nome]. Todos os direitos reservados.</p>
-    </footer>
+        <section class="about">
+            <h2>SOBRE MIM</h2>
+            <p>Sou um Designer Gráfico apaixonado por transformar conceitos abstratos em identidades visuais potentes. Com foco em Branding e Editorial, busco soluções que equilibram estética e estratégia.</p>
+        </section>
+
+        <section class="contact">
+            <h2>VAMOS CRIAR ALGO INCRÍVEL JUNTOS?</h2>
+            <hr class="divider">
+            <div class="contact-links">
+                <a href="https://instagram.com/joao.alvr" class="contact-pill">Insta: @joao.alvr</a>
+                <a href="https://wa.me/5563991169269?text=oiii%20Jo%C3%A3o%20aqui!" class="contact-pill">Cell: (63) 991169269</a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=joao.rocha10@estudante.ifto.edu.br" class="contact-pill" target="_blank">
+   joao.rocha10@estudante.ifto.edu.br
+</a>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 João Ricardo. Todos os direitos reservados.</p>
+        </footer>
+    </main>
+
 </body>
 </html>
