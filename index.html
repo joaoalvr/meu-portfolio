@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio de Design</title>
+    <style>
+        body { background-color: #000; color: #fff; font-family: 'Inter', sans-serif; margin: 0; }
+        header { display: flex; justify-content: space-between; padding: 20px 10% ; align-items: center; }
+        .neon-text { color: #bc13fe; text-shadow: 0 0 10px #bc13fe; } /* Altere para sua cor neon */
+        .hero { text-align: center; padding: 100px 20px; }
+        .hero h1 { font-size: 48px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 50px 10%; }
+        .card { background: #1a1a1a; border-radius: 24px; padding: 20px; border: 1px solid #333; transition: 0.3s; }
+        .card:hover { border-color: #bc13fe; box-shadow: 0 0 20px rgba(188, 19, 254, 0.2); }
+        .card img { width: 100%; border-radius: 15px; }
+        footer { text-align: center; padding: 50px; color: #666; font-size: 14px; }
+        a { color: #fff; text-decoration: none; border-bottom: 1px solid #bc13fe; margin: 0 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div style="font-weight: bold;">[SEU NOME]</div>
+        <nav>Projetos | Sobre | Contato</nav>
+    </header>
+
+    <section class="hero">
+        <h1>Design Gráfico que <span class="neon-text">Conecta.</span></h1>
+        <p>Transformando conceitos em identidades potentes.</p>
+    </section>
+
+    <section class="grid">
+        <div class="card"><h3>Projeto 01</h3><p>Identidade Visual</p></div>
+        <div class="card"><h3>Projeto 02</h3><p>Social Media</p></div>
+        <div class="card"><h3>Projeto 03</h3><p>Branding</p></div>
+        <div class="card"><h3>Projeto 04</h3><p>Editorial</p></div>
+    </section>
+
+    <footer>
+        <p>VAMOS CRIAR JUNTOS?</p>
+        <p><a href="#">Instagram</a> <a href="#">LinkedIn</a></p>
+        <p>© 2026 [Seu Nome]. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
